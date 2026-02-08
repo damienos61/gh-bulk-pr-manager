@@ -1,0 +1,29 @@
+gh-bulk-pr-manager/
+├── cmd/
+│   ├── root.go          # Commandes principales
+│   ├── merge/           # gh-bulk-pr merge
+│   ├── label/           # gh-bulk-pr label
+│   ├── assign/          # gh-bulk-pr assign
+│   └── close/           # gh-bulk-pr close
+├── internal/
+│   ├── api/
+│   │   ├── client.go    # Wrapper GitHub API
+│   │   └── cache.go     # Cache pour rate limiting
+│   ├── filter/
+│   │   ├── parser.go    # Parse filtres avancés
+│   │   └── evaluator.go # Évaluation PR vs filtres
+│   ├── processor/
+│   │   ├── batch.go     # Traitement par lots
+│   │   └── safe_exec.go # Rollback partiel si erreurs
+│   └── ui/
+│       ├── table.go     # Affichage tableau interactif
+│       └── progress.go  # Barres progression bulk
+├── pkg/
+│   ├── config/          # Configuration utilisateur
+│   ├── types/           # Structs globales
+│   └── utils/           # Helpers
+├── scripts/
+│   ├── install.sh       # Installation
+│   └── release.sh       # Build releases
+└── hack/
+    └── test/            # Scripts test avec repo dummy

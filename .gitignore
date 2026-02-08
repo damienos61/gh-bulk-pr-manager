@@ -1,0 +1,37 @@
+# --- Binaires et Exécutables ---
+# Ignore le programme compilé (Windows et Linux/Mac)
+gh-bulk-pr
+gh-bulk-pr.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# --- Configuration et Secrets (CRITIQUE) ---
+# Ignore tes fichiers de config personnels qui contiennent ton token
+.gh-bulk-pr.yaml
+.env
+token.txt
+
+# --- Dépendances Go ---
+# On ne versionne pas le dossier vendor car on utilise go.mod/go.sum
+vendor/
+
+# --- Outils de Développement et IDE ---
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains (GoLand, IntelliJ)
+.idea/
+
+# Fichiers temporaires système
+.DS_Store
+Thumbs.db
+
+# --- Tests ---
+# Ignore les fichiers de couverture de code
+*.out
+*.test
+prof.out
